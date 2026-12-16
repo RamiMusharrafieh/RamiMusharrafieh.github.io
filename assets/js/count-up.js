@@ -3,7 +3,7 @@
   const numbers = document.querySelectorAll('.publication-stats dd');
   if (!numbers.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const DURATION = 2000;
+  const DURATION = 2000, FONT_WAIT = 800;
   const ease = t => 1 - Math.pow(1 - t, 4);
   const counters = [];
 
@@ -22,21 +22,45 @@
   });
   if (!counters.length) return;
 
-  function run(counter) {
-    const start = performance.now();
+  const row = counters[0].dd.closest('.publication-stats');
+  let frame = 0, observer = null, counting = false;
+  const show = share => counters.forEach(c => { c.shown.textContent = c.format(Math.round(share * c.target)); });
+
+  function play() {
+    cancelAnimationFrame(frame);
+    counting = true;
+    show(0);
+    if (document.hidden) return;
+    let start = null;
     const step = now => {
-      const t = Math.min(1, (now - start) / DURATION);
-      counter.shown.textContent = counter.format(Math.round(ease(t) * counter.target));
-      if (t < 1) requestAnimationFrame(step);
+      if (start === null) start = now;
+      const t = Math.min(1, Math.max(0, (now - start) / DURATION));
+      show(ease(t));
+      if (t < 1) frame = requestAnimationFrame(step);
+      else counting = false;
     };
-    requestAnimationFrame(step);
+    frame = requestAnimationFrame(step);
   }
 
-  const row = counters[0].dd.closest('.publication-stats');
-  if (!('IntersectionObserver' in window)) { counters.forEach(run);return; }
-  const observer = new IntersectionObserver(entries => {
-    if (!entries.some(e => e.isIntersecting)) return;
-    observer.disconnect();counters.forEach(run);
-  }, {threshold: .35});
-  observer.observe(row);
+  function playOnceSettled() {
+    const fonts = document.fonts ? document.fonts.ready : Promise.resolve();
+    Promise.race([fonts, new Promise(resolve => setTimeout(resolve, FONT_WAIT))]).then(play);
+  }
+
+  function playWhenSeen() {
+    cancelAnimationFrame(frame);
+    counting = false;
+    if (observer) observer.disconnect();
+    show(0);
+    if (!('IntersectionObserver' in window)) { playOnceSettled();return; }
+    observer = new IntersectionObserver(entries => {
+      if (!entries.some(e => e.isIntersecting)) return;
+      observer.disconnect();playOnceSettled();
+    }, {threshold: .35});
+    observer.observe(row);
+  }
+
+  playWhenSeen();
+  window.addEventListener('pageshow', event => { if (event.persisted) playWhenSeen(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && counting) play(); });
 })();
