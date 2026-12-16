@@ -1,0 +1,121 @@
+.escape-main{width:min(100% - 48px,1120px);max-width:1120px;padding:36px 40px;margin-top:32px}
+.escape-main>h1{font-size:var(--fs-display);margin-bottom:12px}
+.escape-intro{font-size:var(--fs-md);line-height:1.75;color:var(--muted);max-width:760px;margin-bottom:29px}
+.escape-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;align-items:start;gap:24px}
+.escape-cabinet{overflow:hidden;isolation:isolate;border:1px solid var(--line-strong);border-radius:var(--card-radius);background:var(--surface-1);color:#2d526e;box-shadow:0 18px 50px -28px #183e6b1c}
+.escape-scoreboard{display:grid;grid-template-columns:1.2fr 1fr .85fr .85fr 1.2fr;gap:12px;padding:14px 18px;background:var(--surface-2);border-bottom:1px solid var(--line-strong)}
+.escape-scoreboard>div{min-width:0;display:flex;flex-direction:column;gap:5px}
+.escape-scoreboard span{font-size:var(--fs-xs);line-height:1.4;text-transform:uppercase;letter-spacing:.075em;color:var(--muted)}
+.escape-scoreboard strong{font-size:var(--fs-lg);font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis}
+#game-score{color:var(--brand-deep)}#game-captured{color:#327b5a}#game-time{color:#26738a}
+.escape-stage{position:relative}.escape-stage #arcade-canvas{display:block;width:100%;height:auto;aspect-ratio:15/11;touch-action:none;outline-offset:-5px}
+.escape-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px;text-align:center;background:#f3f7fbe8;backdrop-filter:blur(2px)}
+.escape-overlay[hidden],.escape-overlay>[hidden]{display:none}
+.escape-kicker{font-size:var(--fs-xs);line-height:1.6;text-transform:uppercase;letter-spacing:.1em;color:var(--slate);margin:0 0 18px}
+.escape-overlay h2{font-size:clamp(var(--fs-xl), 4vw, var(--fs-2xl));line-height:1.08;font-weight:500;letter-spacing:-.05em;color:var(--brand-deep);margin:0 0 20px}
+.escape-overlay>p:not(.escape-kicker){max-width:370px;font-size:var(--fs-base);line-height:1.8;color:var(--muted);margin:0 0 23px}
+.escape-overlay .primary-button{font-size:var(--fs-sm);font-weight:600;padding:12px 24px;border-radius:5px;background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.escape-overlay .primary-button:hover{background:var(--accent-deep)}.overlay-control-hint{font-size:var(--fs-xs);line-height:1.7;color:var(--muted);margin-top:18px}
+.escape-controls{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px;align-items:center;padding:12px 16px 10px;background:#edf4fbd9;border-top:1px solid var(--line-strong)}
+.move-button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:48px;background:#e6effbd9;border:1px solid var(--line-hover);border-radius:5px;color:var(--slate);font:inherit;font-size:var(--fs-sm);touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 3px 0 #809abf30}
+.move-button kbd{font:inherit;font-size:var(--fs-xs);color:var(--muted)}.move-button.is-held{background:var(--surface-3);color:var(--brand-deep);transform:translateY(2px);box-shadow:0 1px 0 #809abf30}
+.escape-controls>p{font-size:var(--fs-sm);line-height:1.5;color:var(--text);margin:0;text-align:center}
+.escape-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 18px 12px;background:#edf4fbd9}
+.escape-tool{min-height:40px;padding:8px 0;border:0;background:none;color:var(--slate);font:inherit;font-size:var(--fs-sm);line-height:1.5}.escape-tool:hover{color:var(--brand-deep)}.escape-tool:disabled{opacity:.4;cursor:default}
+.escape-cabinet button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.escape-sidebar{display:flex;flex-direction:column;gap:20px}.escape-sidebar h2{font-size:var(--fs-lg);line-height:1.3;font-weight:500;letter-spacing:-.03em;margin:0 0 12px}
+.escape-mission{padding:21px 20px 17px;background:var(--surface-2);border:1px solid var(--line);border-radius:5px}.escape-mission .eyebrow{font-size:var(--fs-xs);line-height:1.7;letter-spacing:.07em;margin-bottom:10px}
+.escape-mission>p:not(.eyebrow){font-size:var(--fs-base);line-height:1.75;color:var(--text);margin-bottom:17px}.escape-record{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid var(--line);padding-top:11px;color:var(--muted);font-size:var(--fs-sm)}.escape-record strong{font-size:var(--fs-lg);font-weight:500;font-variant-numeric:tabular-nums;color:var(--brand-deep)}
+.format-guide,.escape-howto{padding:0 3px}.guide-intro{font-size:var(--fs-sm);line-height:1.7;color:var(--muted);margin-bottom:17px}.format-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}.format-list li{display:flex;align-items:center;gap:12px}.format-icon{display:block;width:40px;height:40px;flex-shrink:0}.format-list strong{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 9px;font-size:var(--fs-sm);font-weight:500;line-height:1.4}.format-list strong>span:not([data-edit-key]){font-size:var(--fs-xs);font-weight:400;color:var(--muted)}.format-list p{font-size:var(--fs-sm);line-height:1.65;color:var(--text);margin:4px 0 0}
+.escape-howto h2{font-size:var(--fs-md)}.escape-howto p{font-size:var(--fs-base);line-height:1.8;color:var(--text);margin:0 0 13px}.escape-howto kbd{font:inherit;font-size:var(--fs-xs);padding:2px 5px;border:1px solid var(--line-strong);border-bottom-width:2px;border-radius:3px;background:var(--surface-1);color:var(--slate)}
+.escape-cabinet:fullscreen{height:100%;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;border:0;border-radius:0;background:var(--canvas);padding:10px;overflow:auto}
+.escape-cabinet:fullscreen>.escape-stage,.escape-cabinet:fullscreen>.escape-scoreboard,.escape-cabinet:fullscreen>.escape-controls,.escape-cabinet:fullscreen>.escape-toolbar{width:min(100%,calc((100dvh - 194px)*var(--arena-ratio,1.363636)));max-width:1200px}
+@media(max-width:1080px){.escape-main{padding:30px}.escape-layout{grid-template-columns:minmax(0,1fr) 220px;gap:22px}.escape-scoreboard{padding:15px 17px}.escape-mission{padding:19px 16px}.move-button{gap:6px}.move-button kbd{display:none}}
+@media(max-width:850px){.escape-main{width:calc(100% - 32px);padding:28px 24px;margin-top:24px}.escape-layout{grid-template-columns:1fr;gap:26px}.escape-sidebar{display:grid;grid-template-columns:1fr 1.4fr;gap:25px}.escape-mission{align-self:start}.format-guide{grid-column:2;grid-row:1/3}.escape-howto{grid-column:1}.escape-intro{font-size:var(--fs-base)}.escape-overlay h2{font-size:var(--fs-2xl)}}
+@media(max-width:560px){.escape-main{width:calc(100% - 32px);padding:24px 18px}.escape-sidebar{grid-template-columns:1fr}.format-guide,.escape-howto{grid-column:auto;grid-row:auto}.escape-controls{grid-template-columns:1fr 1fr;gap:10px;padding:11px 12px 8px}.escape-controls>p{grid-column:1/-1;grid-row:2;font-size:var(--fs-xs);padding:2px 0}.move-button{min-height:48px}.escape-scoreboard{gap:9px;padding:13px}.escape-scoreboard strong{font-size:var(--fs-md)}.escape-scoreboard span{font-size:var(--fs-xs)}.escape-overlay{padding:22px}.escape-overlay h2{font-size:var(--fs-xl)}.escape-overlay>p:not(.escape-kicker){font-size:var(--fs-sm);line-height:1.75;margin-bottom:20px}.escape-kicker{font-size:var(--fs-xs);margin-bottom:14px}.overlay-control-hint{font-size:var(--fs-xs);margin-top:15px}.format-list{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px}.format-list li{align-items:flex-start;gap:8px}.format-icon{width:34px;height:34px}.format-list strong{gap:3px 6px}.format-list p{font-size:var(--fs-sm)}.format-list li:last-child{grid-column:1/-1;max-width:330px}}
+
+.ligand-reward{display:flex;align-items:center;gap:10px;margin:0 0 18px;padding:11px 0 13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.ligand-reward svg{width:41px;height:41px;flex-shrink:0}.ligand-reward>div{display:flex;flex-direction:column;gap:4px}.ligand-reward strong{font-size:var(--fs-sm);font-weight:500;color:#327b5a}.ligand-reward span{font-size:var(--fs-sm);color:var(--text)}
+@media(max-width:560px){.escape-scoreboard{gap:6px;padding:13px 10px}.escape-scoreboard strong{font-size:var(--fs-base)}.escape-scoreboard span{font-size:var(--fs-xs);letter-spacing:.025em}}
+
+/* Saved empty instructions stay editable without leaving empty panels. */
+body:not(.is-editing) .escape-howto:not(:has([data-edit-key]:not(:empty))),
+body:not(.is-editing) .ligand-reward:not(:has([data-edit-key]:not(:empty))),
+body:not(.is-editing) .format-list p:has(> [data-edit-key]:only-child:empty) { display: none; }
+body:not(.is-editing) .escape-mission:not(:has([data-edit-key]:not(:empty))) { padding: 16px; }
+body:not(.is-editing) .escape-mission:not(:has([data-edit-key]:not(:empty))) .escape-record { padding-top: 0; border-top: 0; }
+
+/* ---------------------------------------------------------------------------
+   Arcade cabinet. Appended last so it overrides the editorial styling above;
+   only colour, border and font are touched, so the responsive rules that set
+   padding and grid tracks still apply. A black field in a thin navy frame,
+   bold monospace in a few flat inks, and no bevels, gradients or glow on the
+   panels: the flat look of the sprites, carried out to the edges.
+   --------------------------------------------------------------------------- */
+.escape-cabinet{
+  --ink-sky:#9cc8f5;--ink-slate:#56708f;--ink-mint:#5fd4b0;--ink-green:#8ddb5a;
+  --ink-salmon:#f0866b;--ink-yellow:#f2cc4b;--ink-white:#eef3f8;--frame:#1e3550;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  background:#000;border:1px solid var(--frame);border-radius:6px;color:var(--ink-sky);
+  box-shadow:0 0 0 4px #050b14,0 0 34px -4px #1e4a8055,0 22px 50px -26px #000000b3;
+}
+/* Striped text, as on the canvas: every other line a shade darker. */
+.escape-scoreboard strong,.escape-overlay h2{
+  color:var(--ink);-webkit-text-fill-color:transparent;
+  background:repeating-linear-gradient(to bottom,var(--ink) 0 2px,color-mix(in srgb,var(--ink) 64%,#000) 2px 3px);
+  -webkit-background-clip:text;background-clip:text;
+}
+@media (forced-colors:active){.escape-scoreboard strong,.escape-overlay h2{-webkit-text-fill-color:currentColor;background:none}}
+
+.escape-scoreboard{background:#000;border-bottom:1px solid #12223a;font-family:var(--mono)}
+.escape-scoreboard span{color:var(--ink-slate);font-weight:700;letter-spacing:.12em}
+.escape-scoreboard strong{--ink:var(--ink-sky);font-family:var(--mono);font-weight:800;text-shadow:none}
+#game-score{--ink:var(--ink-sky)}#game-time{--ink:var(--ink-salmon)}#game-captured{--ink:var(--ink-green)}
+#game-dodged{--ink:var(--ink-white)}#game-best{--ink:var(--ink-slate)}
+
+.escape-stage{background:#000}
+.escape-stage #arcade-canvas{image-rendering:pixelated;outline-color:var(--ink-mint)}
+
+.escape-overlay{background:#000000e8;backdrop-filter:none}
+/* Not uppercased: this line names the format that bound you, and IgM, IgG,
+   scFv and F(ab')2 are notation. */
+.escape-kicker{color:var(--ink-sky);font-family:var(--mono);font-weight:800;letter-spacing:.08em;text-transform:none;font-size:16px}
+.escape-overlay h2{--ink:var(--ink-white);font-family:var(--mono);font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+.escape-overlay>p:not(.escape-kicker){color:var(--ink-sky);font-family:var(--mono)}
+.escape-overlay .primary-button{
+  font-family:var(--mono);font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;
+  border-radius:0;background:transparent;border:2px solid var(--ink-yellow);color:var(--ink-yellow);
+  padding:11px 26px;box-shadow:none;
+}
+.escape-overlay .primary-button:hover{background:var(--ink-yellow);border-color:var(--ink-yellow);color:#000}
+.escape-overlay .primary-button:active{transform:translateY(1px)}
+.overlay-control-hint{color:var(--ink-slate);font-family:var(--mono);font-weight:700}
+
+.escape-controls{background:#000;border-top:1px solid #12223a}
+.move-button{
+  background:#000;border:1px solid var(--frame);border-radius:4px;color:var(--ink-sky);
+  font-family:var(--mono);font-weight:700;letter-spacing:.06em;box-shadow:none;
+}
+.move-button:hover{border-color:#2f5480}
+.move-button.is-held{background:#0d1c30;color:var(--ink-white);transform:translateY(1px);box-shadow:none}
+.move-button kbd{color:var(--ink-slate);font-family:var(--mono)}
+.escape-controls>p{color:var(--ink-slate);font-family:var(--mono);font-weight:700;letter-spacing:.08em}
+.escape-toolbar{background:#000}
+.escape-tool{color:var(--ink-slate);font-family:var(--mono);font-weight:700;letter-spacing:.06em}
+.escape-tool:hover{color:var(--ink-sky)}
+.escape-cabinet button:focus-visible{outline:2px solid var(--ink-mint);outline-offset:2px}
+.escape-cabinet:fullscreen{background:#000}
+
+/* The field-guide sprites share the arena's inks, so they need its black. */
+.format-icon{image-rendering:pixelated;background:#000;border:1px solid #1e3550;border-radius:4px;padding:3px}
+.escape-record strong{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;font-weight:700;color:#1d4f73}
+
+@media(max-width:700px){
+  .escape-scoreboard{grid-template-columns:repeat(5,1fr);gap:6px;padding:12px 10px}
+  .escape-scoreboard span{font-size:9px;letter-spacing:.02em}
+  .escape-scoreboard strong{font-size:15px}
+  .escape-toolbar{gap:6px;padding:4px 10px 12px}
+  .escape-tool{font-size:12px;letter-spacing:.02em}
+  .move-button{font-size:13px;letter-spacing:.02em}
+  .escape-controls>p{font-size:12px;letter-spacing:.02em}
+  .overlay-control-hint{font-size:11px}
+}

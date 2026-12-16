@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f3f6fb"><meta name="description" content="About Rami Musharrafieh, a biochemist working across antibody engineering, AI for biology, and biosecurity."><title>About Me · Rami Musharrafieh</title><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap"><link rel="stylesheet" href="assets/css/site.css"><script src="assets/js/phylogenetic-background.js" defer></script><script src="assets/js/about-tabs.js" defer></script><meta property="og:type" content="website"><meta property="og:title" content="About Me · Rami Musharrafieh"><meta property="og:description" content="About Rami Musharrafieh, a biochemist working across antibody engineering, AI for biology, and biosecurity."></head>
+<body class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a><canvas id="phylogeny" aria-hidden="true"></canvas>
+  <header class="site-header" data-tree-quiet><a class="wordmark" href="./" aria-label="Home"><span data-edit-key="site.name">Home</span></a><div class="header-actions"><nav class="social-links" aria-label="Professional profiles"><a class="social-button" href="https://github.com/RamiMusharrafieh" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.08c-3.14.68-3.8-1.33-3.8-1.33-.51-1.31-1.25-1.66-1.25-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.02 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.53-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.01-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.55.23 2.7.11 2.98.73.78 1.16 1.78 1.16 3.01 0 4.32-2.64 5.27-5.15 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a><a class="social-button" href="https://www.linkedin.com/in/rami-musharrafieh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.74H4.98V9.2h2.95v9.54ZM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.29 10.84h-2.95V14.1c0-1.1-.02-2.53-1.54-2.53-1.55 0-1.79 1.21-1.79 2.45v4.72H9.51V9.2h2.83v1.3h.04c.4-.75 1.36-1.55 2.8-1.55 3 0 3.56 1.97 3.56 4.54v5.25Z"/></svg></a><a class="social-button" href="https://scholar.google.com/citations?hl=en&amp;user=pCo91WUAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar profile (opens in a new tab)" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 2-12 9 4.3 3.23A8 8 0 0 1 12 9a8 8 0 0 1 7.7 5.23L24 11 12 2Z"/><circle cx="12" cy="17" r="6"/></svg></a></nav><nav class="top-nav" aria-label="Main navigation"><a href="about.html" aria-current="page"><span data-edit-key="nav.about">About Me</span></a><a href="work.html"><span data-edit-key="nav.work">Work</span></a><a href="projects.html"><span data-edit-key="nav.biology-tools">AI Tools</span></a><a href="publications.html"><span data-edit-key="nav.publications">Publications</span></a><a href="arcade.html"><span data-edit-key="nav.arcade">Arcade</span></a></nav></div></header>
+  <main id="main" tabindex="-1" class="page-main" data-tree-quiet>
+    
+    <div class="about-tabs" role="tablist" aria-label="About Me sections" data-about-tabs hidden>
+      <button class="about-tab" id="about-tab-bio" type="button" role="tab" aria-controls="about-panel-bio" aria-selected="true">Bio</button>
+      <button class="about-tab" id="about-tab-interests" type="button" role="tab" aria-controls="about-panel-interests" aria-selected="false" tabindex="-1">Interests</button>
+      <button class="about-tab" id="about-tab-hobbies" type="button" role="tab" aria-controls="about-panel-hobbies" aria-selected="false" tabindex="-1">Hobbies</button>
+    </div>
+    <section class="about-panel" id="about-panel-bio" role="tabpanel" aria-labelledby="about-tab-bio" tabindex="0">
+      
+      <div class="prose"><p><span data-edit-key="about:#main/div[1]/p[1]/text[1]">I'm a scientist specialized in the development medical countermeasures against biological threats, such as respiratory, bloodborne, or enteric pathogens. During my PhD and postdoctoral training at the University of Arizona and at The Scripps Research Institute, respectively, a lot of my work focused on therapeutic discovery, translational research and vaccine development.</span></p><p><span data-edit-key="about:#main/div[1]/p[2]/text[1]">While I have always been passionate about infectious disease research, I realized after the COVID-19 pandemic how little time there is to respond to a new pathogens, and I thus wanted to work on the problem of preparedness more directly. This led me to join Lawrence Livermore National Laboratory as a staff scientist, where over the years I worked on countermeasures against threats that could cause national and societal harm.</span></p><p><span data-edit-key="about:bio.paragraph.3">Having worked in an academic setting, at a nonprofit institute, and in government, I've come to realize that good science can come from many places, but what is important is that the incremental medical breakthroughs we work so hard to make eventually reach the people they are meant to benefit.</span></p></div>
+    </section>
+    <section class="about-panel" id="about-panel-interests" role="tabpanel" aria-labelledby="about-tab-interests" tabindex="0">
+      <div class="prose"><p><span data-edit-key="about:#main/div[1]/p[3]/text[1]">I'm interested in infectious disease, how pathogens escape our defenses, and how we might find clever strategies to stay ahead of them. And so, a good chunk of my research has focused on studying pathogen evolution, immune and drug escape, and on antibody discovery and antigen design for vaccines, in both macaques and humans. If I had to pin it down to one question I always come back to, it would be how what we do in the lab, whether on the bench, in the field, or on the computer, translates to humans.</span></p><p><span data-edit-key="about:#main/div[1]/p[4]/text[1]">One thing that I find most interesting about pathogens is that they are not predictable. They mutate and adapt, and they regularly catch us off guard. AI behaves in a similar way: you can run a model twice and get two different outputs. It's not surprising, then, that I've become interested in where AI meets biology, including protein language models and machine learning for protein design and prediction. A recent project I had a lot of fun developing was AbXenoFT, a macaque and murine antibody language model fine-tuned from the widely popular protein language model called ESM-2.</span></p></div>
+    </section>
+    <section class="about-panel" id="about-panel-hobbies" role="tabpanel" aria-labelledby="about-tab-hobbies" tabindex="0">
+      
+      <div class="hobby-grid">
+        <article class="hobby-card" id="hobby-bonsai">
+          <button class="hobby-flip-toggle" type="button" aria-label="Show Gardening (bonsai) illustration" aria-describedby="hobby-bonsai-description" aria-controls="hobby-bonsai-art" aria-pressed="false" hidden></button>
+          <div class="hobby-card-inner">
+            <div class="hobby-card-front">
+              <h3><span data-edit-key="about:#main/section#about-panel-hobbies/div[2]/article#hobby-bonsai/h3[1]/text[1]">Gardening </span></h3>
+              <p id="hobby-bonsai-description"><span data-edit-key="about:#main/section#about-panel-hobbies/div[2]/article#hobby-bonsai/p[1]/text[1]">Gardening is my excuse to get outdoors. My favorite plant to grow are chili peppers, and every year I aim for spicier varieties!</span></p>
+              <span class="hobby-card-hint" aria-hidden="true">View illustration</span>
+            </div>
+            <div class="hobby-card-back" id="hobby-bonsai-art" aria-hidden="true">
+              <img class="hobby-illustration hobby-art hobby-art-monet" src="assets/images/hobbies/monet-japanese-footbridge.jpg" width="960" height="774" alt="" loading="lazy" decoding="async">
+              <span class="hobby-return-hint" aria-hidden="true">Tap to return</span>
+            </div>
+          </div>
+        </article>
+        <article class="hobby-card" id="hobby-aquascaping">
+          <button class="hobby-flip-toggle" type="button" aria-label="Show Aquascaping illustration" aria-describedby="hobby-aquascaping-description" aria-controls="hobby-aquascaping-art" aria-pressed="false" hidden></button>
+          <div class="hobby-card-inner">
+            <div class="hobby-card-front">
+              <h3><span data-edit-key="about:#main/section#about-panel-hobbies/div[2]/article#hobby-aquascaping/h3[1]/text[1]">Aquariums  </span></h3>
+              <p id="hobby-aquascaping-description"><span data-edit-key="about:#main/section#about-panel-hobbies/div[2]/article#hobby-aquascaping/p[1]/text[1]">Keeping a planted aquarium, complete with stones, driftwood, and, of course, livestock (shrimp, snails and fish), has been one of my favorite hobbies. </span></p>
+              <span class="hobby-card-hint" aria-hidden="true">View illustration</span>
+            </div>
+            <div class="hobby-card-back" id="hobby-aquascaping-art" aria-hidden="true">
+              <img class="hobby-illustration hobby-art hobby-art-eisen" src="assets/images/hobbies/eisen-koi.jpg" width="960" height="646" alt="" loading="lazy" decoding="async">
+              <span class="hobby-return-hint" aria-hidden="true">Tap to return</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <a class="back-link" href="./"><span data-edit-key="about:#main/a[1]/text[1]">Back to home</span></a>
+  </main><footer class="site-footer" data-tree-quiet>
+    
+    <div class="tree-tools">
+      
+      <button class="icon-button" id="tree-reset" type="button" aria-label="Clear and regrow the background" title="Regrow background"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 9a7 7 0 1 1-.2 5M5 4v5h5"/></svg></button>
+      <button class="icon-button" id="tree-pause" type="button" aria-label="Pause background growth" aria-pressed="false" title="Pause background growth"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg></button>
+    </div>
+  </footer>
+</body></html>
